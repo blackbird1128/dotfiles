@@ -183,7 +183,7 @@ bindsym XF86AudioPrev exec --no-startup-id playerctl previous
 # Applications and utilities
 bindsym $mod+w exec --no-startup-id firefox
 bindsym $mod+n exec --no-startup-id thunar
-bindsym $mod+m exec --no-startup-id emacs
+bindsym $mod+m exec --no-startup-id emacsclient --create-frame --no-wait
 
 bindsym Print exec --no-startup-id screenshot
 
