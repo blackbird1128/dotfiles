@@ -47,7 +47,9 @@ HISTFILE=~/.zsh_history
     fi
 }
 
-alias rebuild-nix="sudo nixos-rebuild switch --flake ~/.config/nixos/"
+alias build-nix='nh os build'
+alias test-nix='nh os test'
+alias rebuild-nix='nh os switch'
 alias cd=z
 alias ls='eza --hyperlink' 
 alias ll='ls -l'

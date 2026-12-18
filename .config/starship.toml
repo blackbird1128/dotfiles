@@ -6,8 +6,9 @@ format = '''(bold green)$time$username$rust$c$python$directory$git_branch$charac
 add_newline = false
 
 [character]
-success_symbol = '[➜](bold green)'
-error_symbol = '[➜](bold green)'
+success_symbol = '[❯](bold green)'
+error_symbol = '[❯](bold red)'
+format = '$symbol '
 
 [username]
 style_user = 'white bold'
